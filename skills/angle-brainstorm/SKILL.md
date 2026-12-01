@@ -72,8 +72,9 @@ one that disagrees with common practice in the field.
 
 An angle with no supporting id is not offered. If the file cannot support three different angles on
 this topic, offer the ones it can support, say what kind of fact is missing for more (for example,
-"a result with a number about pricing"), and offer to add it through `person-interview`. Never fill
-the gap with a general claim.
+"a result with a number about pricing"), and say they can add it through `person-interview`, which
+asks one question about what is missing when a file already exists. Never fill the gap with a general
+claim.
 
 ## Step 5: the pick
 

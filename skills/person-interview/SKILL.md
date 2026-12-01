@@ -23,7 +23,7 @@ a post built on "In March we cut onboarding from 14 days to 3 for a 40-person cl
   language. Section headings and field names in the file stay in English, exactly as in the template.
 - **Record only what the person said.** No rounding up ("about 30" stays "about 30"), no titles or
   results they did not state, no context from general knowledge, no guessing a company's size or field.
-  If something is unclear, ask; do not fill it in.
+  If something is unclear, use the one follow-up for it; otherwise leave it out.
 - **At most one follow-up per question.** An answer with no number, name, date or event gets one
   follow-up that asks for the specific ("Which client was that, or what changed in numbers?"). Whatever
   the second answer is, move on. Never a second follow-up on the same question. If the answer is
@@ -65,12 +65,14 @@ Ask each in your own words, in the person's language, one per message.
 
 Apply the one-follow-up rule to questions 1 and 2 only. Questions 3 and 4 get no follow-up, except
 the single ask for the name of an off-limits item (see "Off limits" under "Turning answers into
-entries").
+entries") and the ask about an entry that mentions an off-limits item (below).
 
 If the answer to question 3 also says what the posts are for, that is the Goal.
 
-Off limits: each item becomes one `X` entry. If an item is also in a fact or story you recorded, keep
-the fact and ask whether to remove it; remove it only if they say yes.
+Off limits: each item becomes one `X` entry. "Private means off limits" covers what the person flags
+while answering, which is never recorded. This paragraph covers an item named at question 4 that an
+entry you already recorded mentions: keep that entry and ask whether to remove it; remove it only if
+they say yes.
 
 ### If they paste facts instead of answering
 
@@ -87,17 +89,20 @@ answers into entries", with no follow-up, then ask questions 3 and 4.
 - **Goal:** record it only if the person said what the posts are for. Otherwise leave it empty and do
   not ask.
 - **Name and Role:** fill them in from what the person says along the way (Role usually comes from
-  question 1). If the name never comes up, leave the field empty and mention it at the review.
+  question 1, and is what they said they do, without a pronoun). If the name never comes up, leave the
+  field empty and mention it at the review.
 
 An empty basic is fine: the skill that needs it asks for it.
 
 ## Turning answers into entries
 
+- **In the first person.** Write every fact, story and off-limits entry the way the person said it,
+  in the first person ("I", "we"). Never add their name, or "he", "she" or "they" for them.
 - **Fact (`F`):** one sentence that carries a number, a name, a date or an event, as the person said
   it. One answer can give several facts. A statement with none of these is not a fact: do not save it
   as `F`.
 - **Story (`S`):** two to six sentences, kept close to the person's own words. Use it for answers to
-  the later questions 1, 2 and 3 and for any case told as a sequence of events. Trim filler; do not
+  the later questions A, B and C and for any case told as a sequence of events. Trim filler; do not
   polish or add.
 - **Off limits (`X`):** one line per item, in the person's own words and with the name they used (a
   client, an employer, a product). The other skills recognise the item in a draft by that name, so a
@@ -149,10 +154,10 @@ An empty basic is fine: the skill that needs it asks for it.
 
 | # | Intent | What to listen for |
 |---|---|---|
-| 1 | A mistake you made, or a belief you dropped, and what changed your mind | The old belief, the event that changed it |
-| 2 | Something people in your field get wrong, and what you saw that shows it | The claim and the case behind it |
-| 3 | The story you tell when someone asks why you do this work | The story in their words |
-| 4 | What the posts are for (only when `Goal` is empty) | Goal: for example, find clients for a consultancy, get hired as a CTO, build an audience for a book |
+| A | A mistake you made, or a belief you dropped, and what changed your mind | The old belief, the event that changed it |
+| B | Something people in your field get wrong, and what you saw that shows it | The claim and the case behind it |
+| C | The story you tell when someone asks why you do this work | The story in their words |
+| D | What the posts are for (only when `Goal` is empty) | Goal: for example, find clients for a consultancy, get hired as a CTO, build an audience for a book |
 
 Ask them only when:
 
@@ -173,9 +178,11 @@ applies. Append new entries by the rules in "Adding to an existing file".
    not rewrite it silently: say what is missing or different and ask whether to repair it. A repair
    keeps every existing entry and id as it is.
 2. Summarise it in one line ("You: Role, writing for Audience on Channels, 6 facts, 2 stories, 1
-   off-limits item").
-3. Ask what they want to add: a new result, a story, an off-limits item, a change to the basics, or
-   answers to the questions under "More questions, for later".
+   off-limits item"), leaving out any field that is empty.
+3. If another skill sent the person here for a specific kind of fact, skip the open question and ask
+   the one that fits what is missing (as in "More questions, for later"). Otherwise ask what they want
+   to add: a new result, a story, an off-limits item, a change to the basics, or answers to the
+   questions under "More questions, for later".
 4. Ask for it with the same rules (one question per message, one follow-up for specifics).
 5. Append new entries after the last one in their section. A new id is the highest existing number in
    that section plus one. Never renumber, never reuse an id, never reorder.
@@ -184,7 +191,8 @@ applies. Append new entries by the rules in "Adding to an existing file".
 
 ## Example (invented person)
 
-> Agent: What did you do for a client recently? Pick one case.
+> Agent: Four questions; "skip" works for any, or paste a few facts instead. What did you do for a
+> client recently? Pick one case.
 > Person: I help small clinics with their booking systems.
 > Agent: Which clinic was the last one?
 > Person: A dental practice in Leeds, in September. No-shows went from 22% to 9% after we added SMS reminders.

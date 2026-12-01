@@ -80,6 +80,17 @@ def test_person_interview_asks_four_questions_first():
         assert old not in text, f"person-interview still says {old!r}"
 
 
+def test_person_interview_first_section_announces_and_asks_no_basics():
+    text = body("person-interview")
+    start, end = text.index("## The first interview"), text.index("## Turning answers into entries")
+    first = text[start:end]
+    for needed in ["four questions", '"skip"', "paste"]:
+        assert needed in first, f"the first interview does not say {needed!r}"
+    for old in ["What are the posts for", "Where will you post"]:
+        assert old not in first, f"the first interview still asks {old!r}"
+    assert "as a statement and not a question" in text and "in the first person" in text
+
+
 @pytest.mark.parametrize("name", SKILLS)
 def test_no_skill_promises_ten_minutes(name):
     assert "ten minutes" not in body(name)
@@ -91,7 +102,15 @@ def test_interview_offer_says_four_short_questions(name):
 
 
 def test_angle_brainstorm_does_not_ask_for_goal():
-    assert "If Goal or Audience is empty" not in body("angle-brainstorm")
+    text = body("angle-brainstorm")
+    for old in ["If Goal", "Goal is empty", "Goal or Audience"]:
+        assert old not in text, f"angle-brainstorm still says {old!r}"
+
+
+def test_angle_brainstorm_gap_offer_is_one_question():
+    text = body("angle-brainstorm")
+    assert "offer to add it through `person-interview`." not in text
+    assert "asks one question about what is missing" in text
 
 
 def test_channel_copies_are_identical():

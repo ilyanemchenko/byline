@@ -161,7 +161,7 @@ Details: [`docs/how-the-check-works.md`](docs/how-the-check-works.md). The texts
 
 ## How it was tested
 
-- **Unit tests:** `python3 -m pytest` runs 182 tests, all passing, on Python 3.9.6. The CI workflow runs
+- **Unit tests:** `python3 -m pytest` runs 184 tests, all passing, on Python 3.9.6. The CI workflow runs
   them on 3.9 and 3.12 on every push and pull request.
 - **Reference set:** 46 tuning texts (26 human, 20 machine) and a holdout of 20 (10 human, 10 machine).
   The bar, fixed before the holdout run: no human text `heavy`, at most 2 human texts `some`, at least
