@@ -174,6 +174,12 @@ Details: [`docs/how-the-check-works.md`](docs/how-the-check-works.md). The texts
   26 checks, 21 passed, none failed and 5 were not run: two editor runs were stopped by the model
   provider's safety filter, and three rewrite steps had nothing to rewrite. The record and the fixes it
   led to are in [`docs/quality-run.md`](docs/quality-run.md).
+- **Shorter interview, after release:** on 2026-12-01 the first interview was cut from ten questions to
+  four; the quality run above used the ten-question version. The new one was run for the same three
+  people in two rounds. It asked 4, 4 and 5 questions where the old one asked 11 each, and 3 when the
+  person pasted facts instead. Not run: the chain from an empty folder, and angles and a draft from a
+  four-question file (stopped by the model provider's safety filter and not repeated), so no run shows
+  a post written from the short file. The record is in the same document.
 - **Install:** `claude plugin validate .` passes, and both install routes above worked from the
   GitHub address. Not verified: that Claude Code or Codex loads and triggers the skills in a live session (no
   model call could be made from the test machine), the ChatGPT app, uploading a skill folder to the
