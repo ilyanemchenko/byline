@@ -72,7 +72,7 @@ If the answer to question 3 also says what the posts are for, that is the Goal.
 Off limits: each item becomes one `X` entry. "Private means off limits" covers what the person flags
 while answering, which is never recorded. This paragraph covers an item named at question 4 that an
 entry you already recorded mentions: keep that entry and ask whether to remove it; remove it only if
-they say yes.
+they say yes. If several entries are involved, ask about them in one message.
 
 ### If they paste facts instead of answering
 

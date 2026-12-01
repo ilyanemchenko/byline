@@ -142,7 +142,7 @@ Defects found in round 1 and fixed before round 2:
 
 | # | Defect | Change |
 |---|---|---|
-| D9 | The run with pasted facts wrote facts in the third person, with a name and a gender the person never gave. | Entries are written the way the person said them, in the first person, with no name or pronoun added. The files of round 2 are in the first person. |
+| D9 | The run with pasted facts wrote facts in the third person, with a name and a gender the person never gave. | Entries are written the way the person said them, in the first person, with no name or pronoun added. The files of round 2 are in the first person. Round 2 used neutral file names and no name reply in the paste run, so there the agent could not have learned a name; the rule is shown by the Tamsin and Agniya runs, where the name was given and no entry carries it. |
 | D10 | `angle-brainstorm` offered "four short questions" to a person who already had a file. | It now says that adding the missing fact takes one question. Checked by reading and by a lint test only, see below. |
 | D11 | "If something is unclear, ask" allowed questions beyond the four. | An unclear answer uses the one follow-up; otherwise it is left out. |
 
@@ -155,7 +155,9 @@ Not run:
 - **Two repeats in round 2.** Oskar's interview and the repeat of `angle-brainstorm` on the unsupported
   topic were stopped by the same filter and not repeated.
 - **Other cases.** A person who answers "skip", a vague first answer, a request for the full interview
-  at the start, a request that names a place outside the five channels.
+  at the start, a request that names a place outside the five channels, an off-limits item named at
+  question 4 that a recorded entry already mentions, a paste that already holds the audience or the
+  off-limits items, and `topic-scout` asking for an empty `Goal` or `Role`.
 
 The example in `examples/tamsin/` comes from the November run. Its post stands on `F7` and `S1`, which
 came from a question that is now in the later set: after the four-question interview alone, that angle
