@@ -15,6 +15,7 @@ EXPECTED = ["angle-brainstorm", "new-post", "person-interview", "post-editor",
             "post-fact-check", "post-writer", "slop-check", "topic-scout"]
 READS_PERSON_FILE = ["angle-brainstorm", "new-post", "post-editor", "post-fact-check", "post-writer", "topic-scout"]
 NO_INVENTION = ["post-editor", "post-fact-check", "post-writer"]
+OFFERS_INTERVIEW = ["angle-brainstorm", "post-editor", "post-fact-check", "post-writer", "topic-scout"]
 SKILLS = sorted(p.parent.name for p in (ROOT / "skills").glob("*/SKILL.md"))
 
 
@@ -70,6 +71,27 @@ def test_no_invention_rule_is_verbatim(name):
 @pytest.mark.parametrize("name", SKILLS)
 def test_no_skill_says_next_free_id(name):
     assert "next free id" not in body(name)
+
+
+def test_person_interview_asks_four_questions_first():
+    text = body("person-interview")
+    assert "four questions" in text
+    for old in ["Four basics", "Five questions", "Where will you post?", "Which language will the posts be in?"]:
+        assert old not in text, f"person-interview still says {old!r}"
+
+
+@pytest.mark.parametrize("name", SKILLS)
+def test_no_skill_promises_ten_minutes(name):
+    assert "ten minutes" not in body(name)
+
+
+@pytest.mark.parametrize("name", OFFERS_INTERVIEW)
+def test_interview_offer_says_four_short_questions(name):
+    assert "1. Run the `person-interview` skill (four short questions), then come back." in body(name)
+
+
+def test_angle_brainstorm_does_not_ask_for_goal():
+    assert "If Goal or Audience is empty" not in body("angle-brainstorm")
 
 
 def test_channel_copies_are_identical():

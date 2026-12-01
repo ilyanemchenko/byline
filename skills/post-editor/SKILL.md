@@ -31,7 +31,7 @@ If `byline/person.md` does not exist, or it has no `## Facts` section, run every
 second (one concrete example from the person's material), and say that check was skipped because
 there is no person file. Then offer two ways on:
 
-1. Run the `person-interview` skill (about ten minutes of questions), then come back.
+1. Run the `person-interview` skill (four short questions), then come back.
 2. Paste a few facts about their work now. If `byline/person.md` exists, never replace it: add the
    facts to it as a new `## Facts` section with `F1`, `F2`, ..., after `## Basics` and before
    `## Stories` (the template's order), and keep every existing section, entry and id as it is, the

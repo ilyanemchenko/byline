@@ -105,7 +105,7 @@ Open your agent in the folder where you want the files to live. The skills save 
 
 | Skill | What it does | Reads | Writes |
 |---|---|---|---|
-| `person-interview` | Interviews you about your work, one question at a time, and saves only what you said | `byline/person.md` if it exists | `byline/person.md` |
+| `person-interview` | Asks you four questions before the first post, one at a time, saves only what you said, and asks more later when you want or a post needs it | `byline/person.md` if it exists | `byline/person.md` |
 | `topic-scout` | Finds topics where recent news in your field meets something you did; with no web search it says so and works from your file | `byline/person.md`, the web | nothing |
 | `angle-brainstorm` | Offers three angles on a topic, each standing on your own facts, and prints the one you pick as an angle card | `byline/person.md` | the angle card, in the chat |
 | `post-writer` | Writes the post from the angle card and your facts, inside the channel's limit | `byline/person.md`, the angle card | `byline/drafts/YYYY-MM-DD-<slug>.md` |
@@ -161,7 +161,7 @@ Details: [`docs/how-the-check-works.md`](docs/how-the-check-works.md). The texts
 
 ## How it was tested
 
-- **Unit tests:** `python3 -m pytest` runs 167 tests, all passing, on Python 3.9.6. The CI workflow runs
+- **Unit tests:** `python3 -m pytest` runs 182 tests, all passing, on Python 3.9.6. The CI workflow runs
   them on 3.9 and 3.12 on every push and pull request.
 - **Reference set:** 46 tuning texts (26 human, 20 machine) and a holdout of 20 (10 human, 10 machine).
   The bar, fixed before the holdout run: no human text `heavy`, at most 2 human texts `some`, at least

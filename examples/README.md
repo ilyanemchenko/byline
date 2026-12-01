@@ -21,6 +21,9 @@ After `post-writer`, three more skills ran and changed nothing. `post-fact-check
 draft with two false claims added on purpose, and reported both. `post-editor` gave one note
 (repetition); it was not applied. `slop-check` found nothing to flag. So the post is the first draft.
 
+`person.md` was made by `person-interview` as it was in the first release, which asked ten questions.
+Today's first interview asks four; the rest of a file like this one is added later.
+
 Every specific in `byline-post.md` traces to the person file: the reader line to `Audience` under
 `## Basics`; 2023, the two clients, the weeks of setup, the three months and the return to
 spreadsheets to `S1`; "under 1,000 orders a month" and "the shelves and the labels" to `F7` and `S1`.

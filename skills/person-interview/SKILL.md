@@ -10,7 +10,8 @@ license: Apache-2.0
 
 Every other byline skill writes from one file: `byline/person.md` in the person's working folder. It
 holds what the person actually said about their work: facts with a number, a name, a date or an
-event, and stories in their own words. This skill fills that file through a short interview.
+event, and stories in their own words. This skill fills that file through a short first interview of
+four questions, and adds to it later.
 
 The file is only as good as its specifics. A post built on "I help companies grow" reads like anyone's;
 a post built on "In March we cut onboarding from 14 days to 3 for a 40-person clinic" reads like theirs.
@@ -38,23 +39,20 @@ a post built on "In March we cut onboarding from 14 days to 3 for a 40-person cl
 Look for `byline/person.md` in the working folder.
 
 - **It exists:** go to "Adding to an existing file" below.
-- **It does not exist:** run the interview.
+- **It does not exist:** run the first interview.
 
-## The interview
+## The first interview: four questions
 
-### 1. Four basics, one per message
+The first interview asks four questions before the first post. Everything else waits for later (see
+"More questions, for later").
 
-1. What are the posts for? (Goal: for example, find clients for a consultancy, get hired as a CTO,
-   build an audience for a book.)
-2. Who should read them? (Audience: the people whose opinion or decision matters for that goal.)
-3. Where will you post? Record the ones from this list: `linkedin, x, threads, telegram, newsletter`.
-   If they name another place, say that byline writes for these five and record those that apply.
-4. Which language will the posts be in? Record it as a language code (`en`, `ru`, `de`, ...).
+### The opening message
 
-Name and Role: fill them in from what the person says along the way (Role usually comes from
-question 1 below). If the name never comes up, leave the field empty and mention it at the review.
+Before question 1, in the same message and in the person's language, say in one or two sentences:
+there are four questions; "skip" works for any of them; or they can paste a few facts about their work
+instead and you will work from those. Then ask question 1. Nothing else goes into that message.
 
-### 2. Five questions, in this order
+### The four questions, in this order
 
 Ask each in your own words, in the person's language, one per message.
 
@@ -62,25 +60,45 @@ Ask each in your own words, in the person's language, one per message.
 |---|---|---|
 | 1 | What you do and for whom, told through one recent concrete case | Role, the kind of client, one real situation |
 | 2 | A result you can put a number or a name on | The number, the unit, the time frame, who it was for |
-| 3 | A mistake you made, or a belief you dropped, and what changed your mind | The old belief, the event that changed it |
-| 4 | Something people in your field get wrong, and what you saw that shows it | The claim and the case behind it |
-| 5 | The story you tell when someone asks why you do this work | The story in their words |
+| 3 | Who should read the posts | Audience: the people whose opinion or decision matters to the person |
+| 4 | What must never be mentioned in a post: a client, an employer, a number, a topic | Each item, by the name they use |
 
-Apply the one-follow-up rule to each.
+Apply the one-follow-up rule to questions 1 and 2 only. Questions 3 and 4 get no follow-up, except
+the single ask for the name of an off-limits item (see "Off limits" under "Turning answers into
+entries").
 
-### 3. Last question: off limits
+If the answer to question 3 also says what the posts are for, that is the Goal.
 
-Ask what must never be mentioned in a post: a client, an employer, a number, a topic. Each item
-becomes one `X` entry. If an item is also in a fact or story you recorded, keep the fact and ask
-whether to remove it; remove it only if they say yes.
+Off limits: each item becomes one `X` entry. If an item is also in a fact or story you recorded, keep
+the fact and ask whether to remove it; remove it only if they say yes.
+
+### If they paste facts instead of answering
+
+The pasted text is their answer to questions 1 and 2. Turn it into entries by the rules in "Turning
+answers into entries", with no follow-up, then ask questions 3 and 4.
+
+### Basics that are not asked for
+
+- **Language:** the language the person writes to you in, as a language code (`en`, `ru`, `de`, ...),
+  unless they said the posts will be in another language.
+- **Channels:** the channels the person named in their request or answers, from this list:
+  `linkedin, x, threads, telegram, newsletter`. If they name another place, say that byline writes for
+  these five and record those that apply. If they named none, leave `Channels` empty and do not ask.
+- **Goal:** record it only if the person said what the posts are for. Otherwise leave it empty and do
+  not ask.
+- **Name and Role:** fill them in from what the person says along the way (Role usually comes from
+  question 1). If the name never comes up, leave the field empty and mention it at the review.
+
+An empty basic is fine: the skill that needs it asks for it.
 
 ## Turning answers into entries
 
 - **Fact (`F`):** one sentence that carries a number, a name, a date or an event, as the person said
   it. One answer can give several facts. A statement with none of these is not a fact: do not save it
   as `F`.
-- **Story (`S`):** two to six sentences, kept close to the person's own words. Use it for answers 3, 4
-  and 5 and for any case told as a sequence of events. Trim filler; do not polish or add.
+- **Story (`S`):** two to six sentences, kept close to the person's own words. Use it for answers to
+  the later questions 1, 2 and 3 and for any case told as a sequence of events. Trim filler; do not
+  polish or add.
 - **Off limits (`X`):** one line per item, in the person's own words and with the name they used (a
   client, an employer, a product). The other skills recognise the item in a draft by that name, so a
   description without the name is not enough: "a logistics client" is a description, the name is what
@@ -122,6 +140,32 @@ whether to remove it; remove it only if they say yes.
 3. Show the whole file to the person.
 4. Ask whether anything is wrong or missing, and fix what they point out.
 5. Tell them the file is plain text at `byline/person.md` and they can edit it by hand at any time.
+6. Tell them, as a statement and not a question, that there are three more questions (a mistake or a
+   belief they dropped, something people in their field get wrong, the story of why they do this
+   work), that answers to them give posts more to stand on, and that they can ask for them at any
+   time. Do not ask them now unless the person says so.
+
+## More questions, for later
+
+| # | Intent | What to listen for |
+|---|---|---|
+| 1 | A mistake you made, or a belief you dropped, and what changed your mind | The old belief, the event that changed it |
+| 2 | Something people in your field get wrong, and what you saw that shows it | The claim and the case behind it |
+| 3 | The story you tell when someone asks why you do this work | The story in their words |
+| 4 | What the posts are for (only when `Goal` is empty) | Goal: for example, find clients for a consultancy, get hired as a CTO, build an audience for a book |
+
+Ask them only when:
+
+- the person asks for more questions or a longer interview; or
+- another skill sent the person here because the file lacks a kind of material. Then ask only the
+  question that fits what is missing.
+
+Never ask them as part of the first interview unless the person asked for it. If the person asks for a
+full or long interview at the start, run the first four questions, save and show the file, then go on
+to these.
+
+Ask each in your own words, in the person's language, one per message. The one-follow-up rule
+applies. Append new entries by the rules in "Adding to an existing file".
 
 ## Adding to an existing file
 
@@ -130,7 +174,8 @@ whether to remove it; remove it only if they say yes.
    keeps every existing entry and id as it is.
 2. Summarise it in one line ("You: Role, writing for Audience on Channels, 6 facts, 2 stories, 1
    off-limits item").
-3. Ask what they want to add: a new result, a story, an off-limits item, or a change to the basics.
+3. Ask what they want to add: a new result, a story, an off-limits item, a change to the basics, or
+   answers to the questions under "More questions, for later".
 4. Ask for it with the same rules (one question per message, one follow-up for specifics).
 5. Append new entries after the last one in their section. A new id is the highest existing number in
    that section plus one. Never renumber, never reuse an id, never reorder.
@@ -150,7 +195,11 @@ made a fact.
 
 ## Common mistakes
 
-- Asking two questions in one message, or the four basics all at once.
+- Asking two questions in one message.
+- Starting without saying how many questions there are.
+- Asking for the language, the channel or the goal in the first interview instead of taking them from
+  what the person wrote or leaving them empty.
+- Going on to the later questions when the person did not ask for them.
 - A second follow-up after a vague answer. One, then move on.
 - Writing "over 20%" when they said "22%", or "a leading clinic" when they said "a dental practice".
 - Saving a general opinion as a fact. Facts carry a number, a name, a date or an event.
