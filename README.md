@@ -1,7 +1,18 @@
 # byline
 
-Posts you would put your name on: eight skills for Claude Code and Codex, and a checker for AI tells
-that needs no model.
+Teach your AI agent to write posts you would put your name on.
+
+For anyone who writes in public with an AI agent and wants each post to stand on their own facts.
+A one-line request tends to come back in the same template. byline gives the agent an editor's
+routine instead. Install it in Claude Code or Codex, and your agent will:
+
+- interview you first, and write only from what you told it
+- find topics where recent news in your field meets something you did
+- offer three angles and settle the point of the post before drafting
+- write for the channel: LinkedIn, X, Threads, Telegram or a newsletter
+- check every claim about you against your own words, and ask about each one it cannot confirm
+- edit like an editor: at most seven notes, and you choose which to apply
+- check the result for AI tells with a script that needs no model
 
 ## What we found
 

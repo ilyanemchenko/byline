@@ -1,7 +1,7 @@
 [project]
 name = "byline"
 version = "0.1.0"
-description = "Skills for posts you would sign your name to: interview, angles, topics, writing, fact check, editing, and a model-free check for AI tells."
+description = "Teach your AI agent to write posts you would sign: interview, topics, angle, draft, fact check, edit, plus a model-free check for AI tells."
 license = { text = "Apache-2.0" }
 authors = [{ name = "Ilya Nemchenko" }]
 requires-python = ">=3.9"

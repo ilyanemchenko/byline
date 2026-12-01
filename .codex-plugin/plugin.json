@@ -1,7 +1,7 @@
 {
   "name": "byline",
   "version": "0.1.0",
-  "description": "Skills for posts you would sign your name to: interview, angles, topics, writing, fact check, editing, and a model-free check for AI tells.",
+  "description": "Teach your AI agent to write posts you would sign: interview, topics, angle, draft, fact check, edit, plus a model-free check for AI tells.",
   "author": {
     "name": "Ilya Nemchenko",
     "url": "https://github.com/ilyanemchenko"
@@ -20,8 +20,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Byline",
-    "shortDescription": "Skills for posts you would sign your name to",
-    "longDescription": "Skills for posts you would sign your name to: interview, angles, topics, writing, fact check, editing, and a model-free check for AI tells.",
+    "shortDescription": "Teach your AI agent to write posts you would sign",
+    "longDescription": "Teach your AI agent to write posts you would sign: interview, topics, angle, draft, fact check, edit, plus a model-free check for AI tells.",
     "developerName": "Ilya Nemchenko",
     "category": "Productivity",
     "capabilities": [
