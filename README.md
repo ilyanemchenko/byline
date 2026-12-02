@@ -83,7 +83,8 @@ codex plugin add byline@byline-skills
 ```
 
 Both routes were run with the commands above against this repository on GitHub, under temporary
-configuration folders, on 12 November 2026, and both installed version 0.1.0 with its eight skills.
+configuration folders, and both installed the plugin with its eight skills: version 0.1.0 on
+12 November 2026 and version 0.1.1 on 2 December 2026.
 
 **Other agents.** The cross-agent installer from the `skills` project documents
 `npx skills add ilyanemchenko/byline`. It was not tested here.
