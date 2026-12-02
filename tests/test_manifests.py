@@ -14,7 +14,7 @@ def load(rel):
 
 def test_claude_plugin_manifest():
     m = load(FILES[0])
-    assert (m["name"], m["version"], m["license"]) == ("byline", "0.1.0", "Apache-2.0")
+    assert (m["name"], m["version"], m["license"]) == ("byline", "0.1.1", "Apache-2.0")
     assert m["author"]["name"] == "Ilya Nemchenko"
     assert m["repository"] == "https://github.com/ilyanemchenko/byline"
 
@@ -27,7 +27,7 @@ def test_claude_marketplace_points_at_root():
 
 def test_codex_manifests():
     p = load(FILES[2])
-    assert (p["name"], p["version"], p["skills"]) == ("byline", "0.1.0", "./skills/")
+    assert (p["name"], p["version"], p["skills"]) == ("byline", "0.1.1", "./skills/")
     entry = load(FILES[3])["plugins"][0]
     assert entry["name"] == "byline" and entry["source"] == {"source": "url", "url": "./"}
 

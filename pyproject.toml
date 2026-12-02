@@ -1,6 +1,6 @@
 [project]
 name = "byline"
-version = "0.1.0"
+version = "0.1.1"
 description = "Teach your AI agent to write posts you would sign: interview, topics, angle, draft, fact check, edit, plus a model-free check for AI tells."
 license = { text = "Apache-2.0" }
 authors = [{ name = "Ilya Nemchenko" }]
